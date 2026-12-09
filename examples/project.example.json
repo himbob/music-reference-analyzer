@@ -1,0 +1,24 @@
+{
+  "name": "Make Death a Liar - Mix 6",
+  "target": {
+    "mix": "/Volumes/T9/path/to/your/mix.wav",
+    "stems": {
+      "vocals": "/Volumes/T9/path/to/your/vocals.wav",
+      "bass": "/Volumes/T9/path/to/your/bass.wav",
+      "drums": "/Volumes/T9/path/to/your/drums.wav"
+    },
+    "aligned": true,
+    "separated": false
+  },
+  "reference": {
+    "mix": "/Volumes/T9/path/to/reference/mix.wav",
+    "stems": {
+      "vocals": "/Volumes/T9/path/to/reference/vocals.wav",
+      "bass": "/Volumes/T9/path/to/reference/bass.wav",
+      "drums": "/Volumes/T9/path/to/reference/drums.wav"
+    },
+    "aligned": true,
+    "separated": true
+  },
+  "sections": []
+}

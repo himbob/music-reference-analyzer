@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add a half-second stereo-width chart comparing target and reference side/mid ratios in HTML reports, with gain-independent interpretation and gaps for inactive or undefined values.
+
 ## 0.1.0 — 2026-12-09
 
 ### Added
